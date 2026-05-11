@@ -1,0 +1,121 @@
+/* Day 1: Music Player Card Styles */
+
+.music-player-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.player-card {
+  /* We will build the card styles here */
+  width: 320px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  display:flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(red, green, blue, 0.1);
+  transition: transform 0.3s ease;
+
+}
+.album-image{
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 13px ;
+ 
+}
+.album-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition:  transform 0.5s ease;
+}
+.song-details{
+  text-align: left;
+
+}
+.song-title {
+  font-size: 1.5rem;
+  font-weight:  700;
+ color: #ffffff;
+ margin-bottom: 4px;
+
+}
+.artist-name {
+  font-size: 1rem;
+  color: #94a3b8;
+  font-weight: 400;
+}
+.artist-name .artist{
+  font-style: italic;
+  margin-left: 3px;
+  font-size: 0.9rem;
+}
+.progress-bar{
+  width: 100%;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+
+}
+.progress-fill{
+  width: 40%;
+  height: 100%;
+   background: linear-gradient(to right, #60a5fa, #a855f7);
+   border-radius: 10px;
+}
+.time-info{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: #64748b;
+  font-family: monospace;
+
+}
+.controls{
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+
+
+}
+.play-button{
+  width: 60px;
+  height: 60px;
+  background:white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px rgba(168, 85, 247, 0.4);
+  transition: all 0.2s ease;
+}
+.play-icon {
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+border-bottom: 10px solid transparent;
+border-left:  15px solid #0f172a;
+margin-left: 4px;
+}
+.player-card:hover{
+  transform: translateY(-8px);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow:  0 20px 40px rgba(0, 0, 0, 0.4);
+}
+.player-card:hover .album-image img {
+  transform: scale(1.1);
+}
+.play-button:hover{
+  transform: scale(1.1);
+  background: #f3f4f6; 
+     box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+}
